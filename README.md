@@ -23,3 +23,7 @@ python3 tao_hsk4.py
 ```
 
 Máy cần có `ffmpeg` và mạng. Giọng đọc là giọng AI của Microsoft Edge. Thời lượng audio ghi trong `shadowing/index.html` và tranh trong `hsk4/pics.js` phải sửa tay.
+
+## Xuất file HTML đơn
+
+`python3 tools/tao_html_don.py THU_MUC_XUAT` gộp mỗi trang thành một file HTML có sẵn audio bên trong để gửi trực tiếp.
