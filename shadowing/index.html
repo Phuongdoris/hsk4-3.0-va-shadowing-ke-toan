@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kế toán nói tiếng Trung</title>
-<meta name="claude:search" content="Bài hội thoại tiếng Trung cho nhân viên kế toán, trình độ HSK3, có audio shadowing. Người học nghe từng câu, nhại theo, đóng vai kế toán, thu âm so sánh và ôn 18 từ chuyên ngành. Trang có nền xanh đen và bảng hội thoại kẻ dòng như sổ cái.">
+<meta name="claude:search" content="Bài hội thoại tiếng Trung cho nhân viên kế toán, trình độ HSK3, có audio shadowing. Người học nghe từng câu, nhại theo, đóng vai kế toán, thu âm so sánh và ôn 18 từ chuyên ngành. Trang có nền xanh đen và bảng hội thoại kẻ dòng như sổ cái, kèm logo cáo và liên kết của Ada Chinese U30+.">
+<link rel="icon" type="image/png" href="ada-logo.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1326);--ink:light-dark(#101a30,#eef1f8);--mut:light-dark(#55607a,#a5b0c8);--rule:light-dark(#d5dbe8,#2a3756);--navy:#101a30;--red:#e51f3a;--redt:light-dark(#c4142d,#ff7487);--hi:light-dark(#fff3b0,#3b3a1c);--soft:light-dark(#f2f4fa,#141e38)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;padding-bottom:190px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 .zh{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
 .w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
 header{background:var(--navy);color:#fff;padding-block:clamp(28px,5vw,52px) 0}
@@ -39,7 +40,11 @@ label.t{display:inline-flex;gap:8px;align-items:center;min-height:44px;margin-ri
 .days{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 28px;border-top:2px solid var(--ink)}.days label{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);cursor:pointer}.days :checked+span{color:var(--mut);text-decoration:line-through}
 @media(max-width:680px){.row{grid-template-columns:minmax(0,1fr) 40px;gap:4px 10px}.row .who{grid-column:1/-1}.dl>div,.pat>div{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){.row{transition:background .15s}}
+.ada{background:#101a30;color:#fff}.ada .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:8px}.ada a{color:#fff;text-decoration:none}.ada .id{display:flex;align-items:center;gap:10px;line-height:1.25;min-height:44px}.ada img{width:48px;height:48px;flex:none}.ada b,.ada small{display:block}.ada small{font-size:13px;color:#ffe45e}.ada .in{flex:none;border:1px solid #fff;border-radius:8px;padding:9px 14px;font-weight:700}
+.foot{color:#fff;background:#101a30;margin-top:clamp(40px,6vw,72px)}.foot .w{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 36px;align-items:center;padding-block:clamp(28px,5vw,48px)}.foot img{width:clamp(110px,20vw,180px);height:auto}.foot{padding-bottom:190px}.foot h2{margin:0 0 8px}.foot p{margin:0 0 16px;max-width:60ch;color:#d3daea}.foot a{color:#ffe45e}.foot .cta{display:inline-block;background:#e51f3a;color:#fff;border-radius:8px;padding:11px 18px;font-weight:700;text-decoration:none;margin:0 8px 8px 0}.foot button{background:transparent;color:#fff;border-color:#fff;margin-bottom:8px}.foot .url{overflow-wrap:anywhere;margin:6px 0 0}.foot textarea{width:100%;min-height:120px;margin-top:10px;font:16px/1.5 inherit}
+@media(max-width:600px){.foot .w{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
+<div class="ada"><div class="w"><a class="id" href="https://u30-chinese-app.pages.dev/?utm_source=shadowing_ke_toan&amp;utm_medium=share"><img src="ada-logo.png" alt="Logo Ada Chinese U30+" width="48" height="48"><span><b>Ada Chinese U30+</b><small>Tiếng Trung cho người đi làm</small></span></a><a class="in" href="https://u30-chinese-app.pages.dev/?utm_source=shadowing_ke_toan&amp;utm_medium=share">Vào web Ada</a></div></div>
 <header><div class="w"><h1>Kế toán nói tiếng Trung với sếp và đồng nghiệp</h1>
 <p>Một ngày cuối tháng của <span class="zh">小阮</span> (Tiểu Nguyễn), kế toán ở một công ty Trung Quốc tại Việt Nam. 28 câu ngắn, ngữ pháp HSK3, đủ việc thật: đối chiếu ngân hàng, hoàn phí, nộp báo cáo, kê khai thuế.</p>
 <div class="tabs" role="tablist" id="tabs"></div></div></header>
@@ -55,8 +60,12 @@ label.t{display:inline-flex;gap:8px;align-items:center;min-height:44px;margin-ri
 <div class="modes" id="modes"><button data-m="nghe">Nghe</button><button data-m="nhai">Shadowing</button><button data-m="vai">Đóng vai</button></div>
 <select id="sp" aria-label="Tốc độ"><option value="0.7">0.7×</option><option value="0.85">0.85×</option><option value="1">1×</option><option value="1.15">1.15×</option></select>
 <button id="mic">Thu âm</button><button id="hear" hidden>Nghe lại giọng mình</button><button class="go" id="go">Phát</button></div></div>
+<footer class="foot" id="foot"><div class="w"><a href="https://u30-chinese-app.pages.dev/?utm_source=shadowing_ke_toan&amp;utm_medium=share"><img src="ada-logo.png" alt="Ada Chinese U30+" width="180" height="180"></a><div><h2>Rủ đồng nghiệp cùng luyện</h2><p>Trang này do Ada Chinese U30+ làm. Trên web Ada có thêm bài học 15 phút mỗi ngày cho người đi làm.</p><a class="cta" href="https://u30-chinese-app.pages.dev/?utm_source=shadowing_ke_toan&amp;utm_medium=share">Học tiếp trên web Ada</a><button id="invite">Sao chép lời mời bạn bè</button><p class="url"><a href="https://u30-chinese-app.pages.dev/?utm_source=shadowing_ke_toan&amp;utm_medium=share">u30-chinese-app.pages.dev</a></p></div></div></footer>
 <script src="data.js"></script>
 <script>{
+// ---- Ada: địa chỉ web và lời mời chia sẻ
+const ADA='https://u30-chinese-app.pages.dev/?utm_source=shadowing_ke_toan&utm_medium=share',HERE=window.claude||self!==top||!/^http/.test(location.protocol)?'https://claude.ai/artifact/FwQ5WJWxT6giZ9xdsepadf':location.origin+location.pathname;
+document.getElementById('invite').onclick=async e=>{const b=e.target,t=`Mình đang luyện hội thoại tiếng Trung cho dân kế toán, có audio để nhại theo. Tập cùng mình nhé!\n${HERE}\n\nHọc tiếng Trung đi làm cùng Ada: ${ADA}`,o='Sao chép lời mời bạn bè';try{await navigator.clipboard.writeText(t);b.textContent='Đã sao chép, dán vào tin nhắn nhé'}catch{let x=document.getElementById('invt');if(!x){x=document.createElement('textarea');x.id='invt';x.readOnly=true;b.parentNode.append(x)}x.value=t;x.focus();x.select();b.textContent='Giữ và chép phần chữ bên dưới'}setTimeout(()=>b.textContent=o,3500)};
 const $=i=>document.getElementById(i),S=DATA.scenes,all=S.flatMap((s,i)=>s.lines.map(l=>({...l,s:i}))),pad=n=>String(n).padStart(2,'0');
 const tri='<span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M1 0l11 7-11 7z"/></svg></span>';
 let mem={};try{mem=JSON.parse(localStorage.kt_shadow||'{}')}catch{}

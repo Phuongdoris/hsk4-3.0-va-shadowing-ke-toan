@@ -7,6 +7,10 @@ Hai trang web tĩnh học tiếng Trung cho người đi làm, trình độ HSK3
 
 Mở `shadowing/index.html` hoặc `hsk4/index.html` bằng trình duyệt, hoặc đưa cả thư mục lên một dịch vụ web tĩnh như Cloudflare Pages. Nút Thu âm cần địa chỉ https.
 
+## Logo và liên kết Ada
+
+Logo là `ada-logo.png` trong từng thư mục. Địa chỉ web Ada nằm trong `index.html` của mỗi trang, tìm `u30-chinese-app.pages.dev` để đổi. Liên kết có gắn `utm_source=de_thi_hsk4` hoặc `utm_source=shadowing_ke_toan` để biết học viên đến từ trang nào.
+
 ## Sửa nội dung
 
 Nội dung nằm trong `tools/lesson.py` (hội thoại) và `tools/exam.py` (đề thi). Sau khi sửa, tạo lại audio và `data.js`:
