@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kế toán nói tiếng Trung</title>
+<meta name="claude:search" content="Bài hội thoại tiếng Trung cho nhân viên kế toán, trình độ HSK3, có audio shadowing. Người học nghe từng câu, nhại theo, đóng vai kế toán, thu âm so sánh và ôn 18 từ chuyên ngành. Trang có nền xanh đen và bảng hội thoại kẻ dòng như sổ cái.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1326);--ink:light-dark(#101a30,#eef1f8);--mut:light-dark(#55607a,#a5b0c8);--rule:light-dark(#d5dbe8,#2a3756);--navy:#101a30;--red:#e51f3a;--redt:light-dark(#c4142d,#ff7487);--hi:light-dark(#fff3b0,#3b3a1c);--soft:light-dark(#f2f4fa,#141e38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;padding-bottom:190px}
+.zh{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:var(--navy);color:#fff;padding-block:clamp(28px,5vw,52px) 0}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.08;margin:0 0 12px;font-weight:800;text-wrap:balance}
+header p{margin:0 0 22px;max-width:62ch;color:#d3daea}
+h2{font-size:clamp(24px,4vw,32px);line-height:1.15;margin:0 0 8px;font-weight:800}
+section{padding-block:clamp(32px,5vw,56px) 0}.sub{color:var(--mut);margin:0 0 18px;max-width:66ch}
+button,select{font:inherit;min-height:44px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:8px 14px;cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ff7817;outline-offset:2px}
+.tabs{display:flex;gap:4px;overflow-x:auto}.tabs button{flex:none;border:0;border-radius:8px 8px 0 0;background:#1f2c4b;color:#d3daea;font-weight:500}.tabs [aria-selected=true]{background:var(--bg);color:var(--ink);font-weight:700}
+.top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-block:20px 12px}.top p{margin:0;flex:1 1 300px}
+label.t{display:inline-flex;gap:8px;align-items:center;min-height:44px;margin-right:12px;cursor:pointer}input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}
+.led{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:86px minmax(0,1fr) 44px;gap:14px;align-items:center;border:0;border-bottom:1px solid var(--rule);border-radius:0;width:100%;text-align:left;padding:14px 8px;background:none}
+.row:hover{background:var(--soft)}.row.on{background:var(--hi)}
+.who{font-weight:700;font-size:15px}.me .who{color:var(--redt)}
+.h{font-size:clamp(20px,3.4vw,25px);line-height:1.45;font-weight:500;display:block}.p{display:block;color:var(--mut);font-size:15px}.v{display:block;font-size:15px}
+.hp .p,.hv .v{display:none}.role .me:not(.show) .h{filter:blur(9px)}.role .me:not(.show) .p{filter:blur(6px)}
+.ic{width:40px;height:40px;border-radius:50%;background:light-dark(#101a30,#2a3a63);display:grid;place-items:center}.ic svg{fill:#fff;width:16px}
+.bar{position:fixed;inset:auto 0 0 0;background:var(--navy);color:#fff;padding:10px 0 max(12px,env(safe-area-inset-bottom));z-index:5}
+.bar .w{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar button,.bar select{background:#1f2c4b;color:#fff;border-color:#3a4a72}.bar .go{background:var(--red);border-color:var(--red);font-weight:700;min-width:104px}
+.modes{display:flex;gap:4px}.modes [aria-pressed=true]{background:#fff;color:#101a30;font-weight:700}
+#st{flex:1 1 200px;font-size:15px;color:#ffe45e;min-height:24px}.bar .rec{background:#e51f3a;border-color:#e51f3a}
+.dl{display:grid;gap:0;border-top:2px solid var(--ink)}.dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px) auto;gap:8px 20px;align-items:center;border-bottom:1px solid var(--rule);padding:14px 0}.dl b{display:block}.dl small{font-size:14px;color:var(--mut)}audio{width:100%;height:44px}
+.dl a{color:var(--redt);font-weight:700}
+.voc{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 24px;border-top:2px solid var(--ink)}.voc button{border:0;border-bottom:1px solid var(--rule);border-radius:0;text-align:left;padding:12px 4px;background:none}.voc button:hover{background:var(--soft)}.voc .zh{font-size:22px;font-weight:700;margin-right:8px}.voc i{color:var(--mut);font-size:14px}
+.pat{border-top:2px solid var(--ink)}.pat>div{padding:16px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 28px}.pat .k{font-size:21px;font-weight:700}.pat .row{border:0;padding:8px;grid-template-columns:minmax(0,1fr) 44px}.pat .h{font-size:20px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 28px;border-top:2px solid var(--ink)}.days label{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);cursor:pointer}.days :checked+span{color:var(--mut);text-decoration:line-through}
+@media(max-width:680px){.row{grid-template-columns:minmax(0,1fr) 40px;gap:4px 10px}.row .who{grid-column:1/-1}.dl>div,.pat>div{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.row{transition:background .15s}}
+</style></head><body>
+<header><div class="w"><h1>Kế toán nói tiếng Trung với sếp và đồng nghiệp</h1>
+<p>Một ngày cuối tháng của <span class="zh">小阮</span> (Tiểu Nguyễn), kế toán ở một công ty Trung Quốc tại Việt Nam. 28 câu ngắn, ngữ pháp HSK3, đủ việc thật: đối chiếu ngân hàng, hoàn phí, nộp báo cáo, kê khai thuế.</p>
+<div class="tabs" role="tablist" id="tabs"></div></div></header>
+<main class="w">
+<div class="top"><p id="desc"></p><div><label class="t"><input type="checkbox" id="tp" checked>Pinyin</label><label class="t"><input type="checkbox" id="tv" checked>Nghĩa</label></div></div>
+<div class="led" id="led"></div>
+<section><h2>Nghe trên đường, không cần nhìn màn hình</h2><p class="sub">Bốn bản audio trọn bài. Bản số 3 đã chừa sẵn khoảng lặng để nhại lại, mỗi câu hai lần.</p><div class="dl" id="dl"></div></section>
+<section><h2>18 từ kế toán dùng mỗi ngày</h2><p class="sub">Bấm để nghe đọc chậm. Âm Hán Việt giúp nhớ nhanh hơn. Phần lớn từ này nằm ngoài HSK3, nhưng là từ nghề của mình nên rất đáng học trước.</p><div class="voc" id="voc"></div></section>
+<section><h2>Bốn mẫu câu, thay từ là dùng được</h2><p class="sub">Nghe mẫu, nhại lại, rồi tự đặt một câu về công việc thật của mình.</p><div class="pat" id="pat"></div></section>
+<section><h2>7 ngày, mỗi ngày 10 phút</h2><p class="sub">Lười cũng theo được. Làm xong thì đánh dấu, trang sẽ nhớ trên máy này.</p><div class="days" id="days"></div></section>
+</main>
+<div class="bar"><div class="w"><div id="st" role="status">Bấm Phát, hoặc chạm vào một câu bất kỳ.</div>
+<div class="modes" id="modes"><button data-m="nghe">Nghe</button><button data-m="nhai">Shadowing</button><button data-m="vai">Đóng vai</button></div>
+<select id="sp" aria-label="Tốc độ"><option value="0.7">0.7×</option><option value="0.85">0.85×</option><option value="1">1×</option><option value="1.15">1.15×</option></select>
+<button id="mic">Thu âm</button><button id="hear" hidden>Nghe lại giọng mình</button><button class="go" id="go">Phát</button></div></div>
+<script src="data.js"></script>
+<script>{
+const $=i=>document.getElementById(i),S=DATA.scenes,all=S.flatMap((s,i)=>s.lines.map(l=>({...l,s:i}))),pad=n=>String(n).padStart(2,'0');
+const tri='<span class="ic" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M1 0l11 7-11 7z"/></svg></span>';
+let mem={};try{mem=JSON.parse(localStorage.kt_shadow||'{}')}catch{}
+const keep=()=>{try{localStorage.kt_shadow=JSON.stringify(mem)}catch{}};
+let sc=mem.sc||0,mode=mem.mode||'nhai',cur=-1,run=0;const a=new Audio();a.preservesPitch=true;
+const wait=(ms,id)=>new Promise(r=>setTimeout(()=>r(id===run),ms));
+const say=t=>$('st').textContent=t;
+$('tabs').innerHTML=S.map((s,i)=>`<button role="tab" data-i="${i}">${i+1}. ${s.t}</button>`).join('');
+$('sp').value=mem.sp||'1';
+function draw(){[...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-selected',i===sc));$('desc').textContent=S[sc].d;
+ $('led').innerHTML=all.map((l,i)=>l.s===sc?`<button class="row ${l.r==='小阮'?'me':''}" data-i="${i}"><span class="who zh">${l.r}</span><span><span class="h zh" lang="zh">${l.h}</span><span class="p">${l.p}</span><span class="v">${l.v}</span></span>${tri}</button>`:'').join('');
+ $('led').className='led '+(mode==='vai'?'role ':'')+($('tp').checked?'':'hp ')+($('tv').checked?'':'hv');
+ [...$('modes').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));mark()}
+function mark(){document.querySelectorAll('#led .row').forEach(r=>{const on=+r.dataset.i===cur;r.classList.toggle('on',on);if(on&&run)r.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})}
+function play(src,id){return new Promise(res=>{a.src=src;a.playbackRate=+$('sp').value;a.onended=()=>res(id===run);a.onerror=()=>{say('Không tải được audio, thử lại nhé.');stop();res(false)};a.play().catch(()=>{if(id===run)stop();res(false)})})}
+let live=false,ids=0;
+function stop(){run=++ids;live=false;a.pause();$('go').textContent='Phát'}
+async function start(i,one){stop();const id=run=++ids;live=true;$('go').textContent='Dừng';
+ for(;i<all.length&&(one||all[i].s===sc);i++){cur=i;mark();const l=all[i],f=`audio/l${pad(i+1)}.mp3`;
+  if(mode==='vai'&&l.r==='小阮'&&!one){say('Đến lượt bạn nói: '+l.v);const sec=l.h.length*.33+1.6;if(!await wait(sec*1000/+$('sp').value,id))return;document.querySelector(`#led [data-i="${i}"]`)?.classList.add('show');say('Đáp án');if(!await play(f,id))return;if(!await wait(500,id))return}
+  else{const n=mode==='nhai'?2:1;for(let k=0;k<n;k++){say(l.r+': '+l.h);if(!await play(f,id))return;if(mode==='nhai'){say(`Nhại lại (${k+1}/${n})`);if(!await wait((a.duration/+$('sp').value*1.25+.6)*1000,id))return}else if(!await wait(450,id))return}}
+  if(one)break}
+ if(!one)cur=-1;stop();mark();say(one?'Xong câu này. Chạm câu khác hoặc bấm Phát.':'Xong cảnh này. Bấm Phát để tập lại, hoặc sang cảnh kế tiếp.')}
+$('go').onclick=()=>live?(stop(),say('Đã dừng.')):start(cur>=0&&all[cur].s===sc?cur:all.findIndex(l=>l.s===sc));
+$('led').onclick=e=>{const r=e.target.closest('.row');if(!r)return;r.classList.add('show');start(+r.dataset.i,true)};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){stop();sc=mem.sc=+b.dataset.i;cur=-1;keep();draw()}};
+$('modes').onclick=e=>{const b=e.target.closest('button');if(b){stop();mode=mem.mode=b.dataset.m;keep();draw();say({nghe:'Nghe liền mạch cả cảnh.',nhai:'Mỗi câu phát 2 lần, có khoảng lặng để nhại lại.',vai:'Câu của 小阮 bị che. Bạn nói trước, rồi nghe đáp án.'}[mode])}};
+$('tp').onchange=$('tv').onchange=draw;$('sp').onchange=()=>{mem.sp=$('sp').value;a.playbackRate=+mem.sp;keep()};
+const solo=src=>{stop();const id=run=++ids;play(src,id)};
+$('voc').innerHTML=DATA.vocab.map((v,i)=>`<button data-i="${i}"><span class="zh" lang="zh">${v[0]}</span>${v[1]}<br>${v[3]} <i>(${v[2]})</i></button>`).join('');
+$('voc').onclick=e=>{const b=e.target.closest('button');if(b)solo(`audio/v${pad(+b.dataset.i+1)}.mp3`)};
+let k=0;$('pat').innerHTML=DATA.patterns.map(p=>`<div><div><span class="k zh" lang="zh">${p[0]}</span><br>${p[1]}</div><div>${p[2].map(x=>`<button class="row" data-i="${++k}"><span><span class="h zh" lang="zh">${x[0]}</span><span class="p">${x[1]}</span><span class="v">${x[2]}</span></span>${tri}</button>`).join('')}</div></div>`).join('');
+$('pat').onclick=e=>{const b=e.target.closest('button');if(b)solo(`audio/p${pad(+b.dataset.i)}.mp3`)};
+const F=[['1-hoi-thoai-tu-nhien','1. Tốc độ tự nhiên','Nghe để quen tai, 1 phút 48 giây'],['2-hoi-thoai-cham','2. Đọc chậm','Bắt từng âm, 2 phút 24 giây'],['3-shadowing-co-khoang-lap','3. Shadowing có khoảng lặng','Mỗi câu 2 lần, 7 phút 13 giây'],['4-dong-vai-ke-toan','4. Đóng vai kế toán','Chỉ có sếp và đồng nghiệp nói. Nghe tiếng "ting" là đến lượt mình']];
+const inClaude=!!window.claude;
+$('dl').innerHTML=F.map(f=>`<div><div><b>${f[1]}</b><small>${f[2]}</small></div><audio controls preload="none" src="audio/${f[0]}.mp3"></audio>${inClaude?`<button data-f="${f[0]}" hidden>Tải MP3</button>`:`<a href="audio/${f[0]}.mp3" download>Tải MP3</a>`}</div>`).join('');
+$('dl').addEventListener('play',e=>{stop();document.querySelectorAll('#dl audio').forEach(x=>x!==e.target&&x.pause())},true);
+if(inClaude)claude.use('downloads').then(d=>{if(!d)return;$('dl').querySelectorAll('button').forEach(b=>{b.hidden=false;b.onclick=async()=>{try{await d.save({filename:b.dataset.f+'.mp3',data:await(await fetch(`audio/${b.dataset.f}.mp3`)).blob()})}catch{b.textContent='Chưa tải được'}}})}).catch(()=>{});
+const D=['Nghe cả bài 2 lần, chỉ nhìn nghĩa. Chưa cần nói.','Shadowing cảnh 1 ở tốc độ 0.85×, 3 lượt.','Shadowing cảnh 2, ôn lại cảnh 1 một lượt.','Shadowing cảnh 3, học 9 từ đầu.','Shadowing cảnh 4, học 9 từ còn lại.','Tắt pinyin, đóng vai cả 4 cảnh.','Thu âm một cảnh đóng vai, gửi cho thầy cô sửa.'];
+$('days').innerHTML=D.map((t,i)=>`<label><input type="checkbox" id="day${i}" ${mem['d'+i]?'checked':''}><span><b>Ngày ${i+1}.</b> ${t}</span></label>`).join('');
+$('days').onchange=e=>{mem['d'+e.target.id.slice(3)]=e.target.checked;keep()};
+let mr,url;const mic=$('mic');if(!navigator.mediaDevices||!window.MediaRecorder)mic.hidden=true;
+mic.onclick=async()=>{if(mr?.state==='recording'){mr.stop();return}stop();try{const s=await navigator.mediaDevices.getUserMedia({audio:true}),c=[];mr=new MediaRecorder(s);mr.ondataavailable=e=>c.push(e.data);mr.onstop=()=>{s.getTracks().forEach(t=>t.stop());if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(new Blob(c,{type:mr.mimeType}));mic.textContent='Thu âm';mic.classList.remove('rec');$('hear').hidden=false;say('Đã thu. Nghe lại rồi so với câu mẫu nhé.')};mr.start();mic.textContent='Dừng thu';mic.classList.add('rec');say('Đang thu âm, bạn nói đi…')}catch{mic.hidden=true;say('Chỗ này không mở được micro. Bạn dùng ứng dụng Ghi âm của điện thoại nhé.')}};
+$('hear').onclick=()=>{stop();const id=run=++ids,r=$('sp').value;$('sp').value='1';play(url,id);$('sp').value=r};
+draw();
+}</script></body></html>

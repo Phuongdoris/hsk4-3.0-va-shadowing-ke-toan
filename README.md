@@ -1,1 +1,21 @@
-# hsk4-3.0-va-shadowing-ke-toan
+# HSK4 3.0 và shadowing kế toán
+
+Hai trang web tĩnh học tiếng Trung cho người đi làm, trình độ HSK3 lên HSK4.
+
+- `shadowing/`: hội thoại nghề kế toán, 28 câu, có audio nghe, shadowing và đóng vai.
+- `hsk4/`: đề thi thử HSK4 theo cấu trúc 3.0, 70 câu, có audio, chấm điểm và lời giải tiếng Việt. Đề tự soạn, không phải đề chính thức.
+
+Mở `shadowing/index.html` hoặc `hsk4/index.html` bằng trình duyệt, hoặc đưa cả thư mục lên một dịch vụ web tĩnh như Cloudflare Pages. Nút Thu âm cần địa chỉ https.
+
+## Sửa nội dung
+
+Nội dung nằm trong `tools/lesson.py` (hội thoại) và `tools/exam.py` (đề thi). Sau khi sửa, tạo lại audio và `data.js`:
+
+```
+pip install edge-tts numpy
+cd tools
+python3 tao_shadowing.py
+python3 tao_hsk4.py
+```
+
+Máy cần có `ffmpeg` và mạng. Giọng đọc là giọng AI của Microsoft Edge. Thời lượng audio ghi trong `shadowing/index.html` và tranh trong `hsk4/pics.js` phải sửa tay.
